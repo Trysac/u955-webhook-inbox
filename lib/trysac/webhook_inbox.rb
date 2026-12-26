@@ -2,8 +2,6 @@
 
 require_relative "webhook_inbox/version"
 require_relative "webhook_inbox/error"
-require_relative "webhook_inbox/blank_input_error"
-require_relative "webhook_inbox/text"
 require_relative "webhook_inbox/id_generator"
 require_relative "webhook_inbox/captured_request"
 require_relative "webhook_inbox/store"
